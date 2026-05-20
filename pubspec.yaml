@@ -1,0 +1,38 @@
+name: soil_advisor_app
+description: Soil Advisor App for farmers in Uganda
+
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  intl: ^0.20.2
+  flutter_tts: ^3.8.0
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  share_plus: ^7.2.1
+  path_provider: ^2.1.1
+  flutter_blue_plus: ^1.32.12
+  permission_handler: ^11.3.0
+  shared_preferences: ^2.2.2
+  fl_chart: ^0.66.0
+  video_player: ^2.8.2
+  cached_network_image: ^3.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
